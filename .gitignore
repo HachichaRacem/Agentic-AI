@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+frontend/node_modules/
+frontend/dist/
+.env
+.env.*
+!.env.example
+keys.txt
+*.key
+*.pem
+qdrant_db/
+.DS_Store
+Thumbs.db
